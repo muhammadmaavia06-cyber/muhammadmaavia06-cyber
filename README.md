@@ -2,7 +2,7 @@
 
 **Frontend & Web Developer** · Karachi, Pakistan
 
-[Portfolio](https://internporfolio.netlify.app) · [Email](mailto:muhammadmaavia06@gmail.com)
+[Portfolio](https://muhammadmaavia06-cyber.github.io/portfolio/) · [Email](mailto:muhammadmaavia06@gmail.com)
 
 ---
 
@@ -26,5 +26,5 @@ I build responsive web interfaces and full-stack PHP applications. Clean layouts
 
 Open to frontend, web development and full-stack roles, and to freelance frontend work.
 
-- Portfolio: https://internporfolio.netlify.app
+- Portfolio: https://muhammadmaavia06-cyber.github.io/portfolio/
 - Email: muhammadmaavia06@gmail.com
