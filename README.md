@@ -28,4 +28,5 @@ Open to frontend, web development and full-stack roles, and to freelance fronten
 
 - Portfolio: https://muhammadmaavia06-cyber.github.io/portfolio/
 - LinkedIn: https://www.linkedin.com/in/muhammadmaaviaabdulkhalid/
-- Email: muhammadmaavia06@gmail.com
+- Email: muhammadmaavia06@gmail.com| **[Ledger — Invoice Manager](https://github.com/muhammadmaavia06-cyber/ledger-invoice-manager)** | Client and invoice manager with line items, payment status and a print-ready invoice view ([live demo](https://muhammadmaavia06-cyber.github.io/ledger-invoice-manager/?demo)) | PHP · Laravel · MySQL · Blade |
+
